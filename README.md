@@ -42,6 +42,8 @@ A summary of widely-used AI evaluation methods:
 
 In-depth analysis of successful AI evaluation implementations across various industries, showcasing how different methods yield meaningful insights and improvements.
 
+- [NeoMundi Agentic Mission Observatory](https://station.neomundi.org/agentic-mission-001.html?lang=en) — Follow a public n8n experiment from its mission scenario to a recorded model observation and receipt.
+
 ## Resources
 
 A compilation of additional readings, tools, and datasets beneficial for AI evaluation.
